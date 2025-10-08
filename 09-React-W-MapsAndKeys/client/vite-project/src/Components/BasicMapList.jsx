@@ -4,7 +4,7 @@ export function BasicMapList() {
   return (
     <ul>
       {itemStorage.map(function (item) {
-        return <li>{item}</li>;
+        return <li key={item}>{item}</li>;
       })}
     </ul>
   );

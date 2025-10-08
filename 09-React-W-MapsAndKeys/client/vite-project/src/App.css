@@ -4,3 +4,12 @@
   margin: 0px;
   text-align: center;
 }
+
+.sport-items {
+  background-color: rgb(255, 211, 14);
+  margin: auto; 
+  width: 50%; 
+  margin-top: 5px;
+  display: block;
+  cursor: pointer;
+}
